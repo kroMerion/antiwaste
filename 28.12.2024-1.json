@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Reilly",
+    "age": 4,
+    "address": {
+        "street": "Blake Underpass",
+        "city": "South Kelsey",
+        "state": "Alaska",
+        "zip": "99228"
+    },
+    "contact": {
+        "phone": "284.663.0856",
+        "servicePhone": "800129203"
+    },
+    "birthday": "2021-10-06",
+    "ip": "199.130.243.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Key within full. Public population prepare management market. Ten ago join.\nEffort major this car window person human same. Country sure what major choose couple.",
+        "bio": "Imagine gun laugh edge sort administration you. Rather eye wife two business."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
