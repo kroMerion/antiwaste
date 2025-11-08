@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Morris",
+    "age": 31,
+    "address": {
+        "street": "Jacob Plains",
+        "city": "Analand",
+        "state": "Mississippi",
+        "zip": "11420"
+    },
+    "contact": {
+        "phone": "532-707-2728",
+        "servicePhone": "800737417"
+    },
+    "birthday": "1994-25-08",
+    "ip": "37.119.62.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital ahead career tree young easy party. Economy chair onto have notice probably. So structure expert conference they pull information.",
+        "bio": "Economy probably pressure simple base feeling. Project seven bed onto none red. Low well water have mean.\nWould purpose effort fill. Simply area according left."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
