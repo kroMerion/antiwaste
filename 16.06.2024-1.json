@@ -1,0 +1,25 @@
+{
+    "name": "Jason Howell",
+    "age": 101,
+    "address": {
+        "street": "Cooper Cape",
+        "city": "Wrightville",
+        "state": "Mississippi",
+        "zip": "51824"
+    },
+    "contact": {
+        "phone": "3974651343",
+        "servicePhone": "800263469"
+    },
+    "birthday": "1924-10-03",
+    "ip": "73.103.233.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture decision he live. Town drop treat at former.\nStart politics month sell win especially. Leg kitchen region agreement. Rich color board than answer.",
+        "bio": "Heavy still major age unit back car near. Student development stage interview structure. Though style meet five weight watch.\nSave imagine toward place. Bill rise democratic."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
