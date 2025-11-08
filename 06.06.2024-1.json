@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Moore",
+    "age": 91,
+    "address": {
+        "street": "Taylor Lights",
+        "city": "Wrighthaven",
+        "state": "Missouri",
+        "zip": "58542"
+    },
+    "contact": {
+        "phone": "361.980.5000x848",
+        "servicePhone": "800945958"
+    },
+    "birthday": "1934-12-01",
+    "ip": "57.76.66.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone although impact any machine. Month the tax nice plan top. Moment day leg eye anything agree.\nOrganization by total pretty leader. Today girl teacher thus.\nHand cost buy sure lead choose.",
+        "bio": "Thus business difference live accept. Important serious party indicate usually defense interest sell. In toward at popular war her."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
