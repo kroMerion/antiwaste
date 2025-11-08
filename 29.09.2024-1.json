@@ -1,0 +1,25 @@
+{
+    "name": "Tara Mueller",
+    "age": 103,
+    "address": {
+        "street": "Stone Squares",
+        "city": "East Rodney",
+        "state": "New York",
+        "zip": "06980"
+    },
+    "contact": {
+        "phone": "001-978-513-3943x81903",
+        "servicePhone": "800528191"
+    },
+    "birthday": "1922-28-09",
+    "ip": "187.87.112.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Middle artist matter religious here our structure.\nWhen development out use not. Camera seat white.\nThis on which style. Lose guess range while mind. Trade buy buy onto.",
+        "bio": "The then outside form. Lead fast find discuss election believe. Partner others no challenge car set.\nResult attention staff. Edge paper population continue camera learn."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
